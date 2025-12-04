@@ -1,0 +1,145 @@
+.welcome-screen {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #002855 0%, #001a3d 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.welcome-container {
+  max-width: 400px;
+  width: 100%;
+}
+
+/* Header Section */
+.welcome-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.welcome-logo-container {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.welcome-logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-app-title {
+  color: white;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.welcome-text {
+  color: white;
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 8px;
+  opacity: 0.95;
+}
+
+.welcome-subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+/* Features Grid */
+.welcome-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.welcome-feature-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 24px 20px;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: left;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+}
+
+.welcome-feature-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-feature-icon {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.welcome-feature-title {
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.welcome-feature-description {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .welcome-container {
+    max-width: 100%;
+  }
+
+  .welcome-features-grid {
+    gap: 12px;
+  }
+
+  .welcome-feature-card {
+    padding: 20px 16px;
+    min-height: 140px;
+  }
+
+  .welcome-app-title {
+    font-size: 28px;
+  }
+
+  .welcome-feature-title {
+    font-size: 15px;
+  }
+
+  .welcome-feature-description {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .welcome-container {
+    max-width: 500px;
+  }
+}
